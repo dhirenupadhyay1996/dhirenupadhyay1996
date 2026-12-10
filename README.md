@@ -1,106 +1,89 @@
-# Hi there 👋, I'm Dhiren Upadhyay
+<h1 align="center">Hi 👋, I'm YOUR_NAME</h1>
+<h3 align="center">Software Developer | Backend Developer | Full Stack Developer</h3>
 
-### 💻 Full Stack Developer | Backend Developer | Python & PHP Developer
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+Developer;Full+Stack+Developer;Building+Scalable+APIs;Cloud+%26+DevOps+Enthusiast" alt="Typing SVG" />
+  </a>
+</p>
 
-I'm a software developer passionate about building scalable web applications, robust backend systems, and seamless API integrations.
-
-I enjoy solving real-world problems through technology, developing secure REST APIs, working with databases, and deploying applications on cloud infrastructure.
-
----
-
-## 🚀 About Me
-
-- 💻 Developing backend applications using **Laravel, PHP, Python, and FastAPI**.
-- 🌐 Building modern web applications using **Next.js, React.js, and TypeScript**.
-- ⚙️ Developing and integrating RESTful APIs and third-party services.
-- 🗄️ Working with database design, MySQL, and SQLAlchemy.
-- ☁️ Working with AWS services and cloud infrastructure.
-- 🔐 Implementing JWT authentication, authorization, and secure API communication.
-- 💳 Integrating payment gateways and external financial APIs.
-- 🔄 Managing Git workflows, deployments, and production environments.
-- 📚 Always learning and exploring new technologies.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+</p>
 
 ---
 
-## 💻 Tech Stack
+### 🧑‍💻 About Me
 
-### Backend Development
-
-
-
-\
-
-
-### Frontend Development
-
-
-
-
-
-\
-
-
-### Database
-
-\
-
-
-### Cloud & DevOps
-
-
-
-
-
-\
-
-
-### Authentication & Integrations
-
-
-
-\
-
-
-### Development Tools
-
-
-\
-
+- 🔭 Building **scalable backend applications**
+- 🌐 Developing **REST APIs** and **third-party integrations**
+- ☁️ Working with **cloud infrastructure and deployment**
+- 🌱 Always **learning new technologies** and improving my development skills
+- 📫 Reach me at **YOUR_EMAIL**
 
 ---
 
-## 🛠️ What I Build
+### 🚀 Tech Stack
 
-- Scalable backend applications and REST APIs.
-- Full-stack web applications.
-- Financial technology and loan management solutions.
-- Third-party API and payment gateway integrations.
-- Secure authentication and authorization systems.
-- Cloud-based application deployment.
-- Database-driven applications and automation.
+**Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi" />
+</p>
 
----
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
+</p>
 
-## 📊 GitHub Statistics
+**Database**
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
 
-\<p align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+**Cloud & DevOps**
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
-## 🐍 GitHub Contribution Snake
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" /> \</p>
-
----
-
-## 🤝 Connect With Me
-
-\<p align="left">   \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,postman" />
+  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" height="48" />
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+### 📊 GitHub Statistics
 
-**Let's connect, collaborate, and build something amazing together!** 🚀
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+### 📫 Connect With Me
+
+<p align="left">
+  <a href="YOUR_LINKEDIN_URL" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/YOUR_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">⭐ Thanks for visiting my profile! ⭐</p>
