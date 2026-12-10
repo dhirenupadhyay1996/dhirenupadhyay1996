@@ -25,30 +25,50 @@
 
 ### 🚀 Tech Stack
 
-**Backend**
+**Backend Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi" height="45" />
+</p>
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,fastapi" />
+  PHP &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Laravel &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Python &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; FastAPI
 </p>
 
-**Frontend**
+**Frontend Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" height="45" />
+</p>
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
+  HTML5 &nbsp;&nbsp;&nbsp; CSS3 &nbsp;&nbsp;&nbsp; JavaScript &nbsp;&nbsp;&nbsp; React &nbsp;&nbsp;&nbsp; Next.js
 </p>
 
 **Database**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" height="45" />
+</p>
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+  MySQL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PostgreSQL
 </p>
 
 **Cloud & DevOps**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github" height="45" />
+</p>
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,github" />
+  AWS &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Docker &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Git &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GitHub
 </p>
 
-**Tools**
+**Development Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,postman" height="45" />
+  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" height="45" />
+</p>
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,postman" />
-  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" height="48" />
+  VS Code &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Postman &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; DBeaver
 </p>
 
 ---
