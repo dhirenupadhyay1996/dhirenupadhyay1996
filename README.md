@@ -19,7 +19,7 @@
 - 🌐 Developing **REST APIs** and **third-party integrations**
 - ☁️ Working with **cloud infrastructure and deployment**
 - 🌱 Always **learning new technologies** and improving my development skills
-- 📫 Reach me at **YOUR_EMAIL**
+- 📫 Reach me at **udhiren2894@gmail.com**
 
 ---
 
