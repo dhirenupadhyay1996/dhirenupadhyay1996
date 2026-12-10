@@ -8,18 +8,27 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Dhirenupadhyay1996&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
 ---
+I'm a software developer passionate about building scalable web applications, robust backend systems, and seamless API integrations.
 
-### 🧑‍💻 About Me
+I enjoy solving real-world problems through technology, developing secure REST APIs, working with databases, and deploying applications on cloud infrastructure.
 
-- 🔭 Building **scalable backend applications**
-- 🌐 Developing **REST APIs** and **third-party integrations**
-- ☁️ Working with **cloud infrastructure and deployment**
-- 🌱 Always **learning new technologies** and improving my development skills
-- 📫 Reach me at **udhiren2894@gmail.com**
+---
+
+## 🚀 About Me
+
+- 💻 Developing backend applications using **Laravel, PHP, Python, and FastAPI**.
+- 🌐 Building modern web applications using **Next.js, React.js, and TypeScript**.
+- ⚙️ Developing and integrating RESTful APIs and third-party services.
+- 🗄️ Working with database design, MySQL, and SQLAlchemy.
+- ☁️ Working with AWS services and cloud infrastructure.
+- 🔐 Implementing JWT authentication, authorization, and secure API communication.
+- 💳 Integrating payment gateways and external financial APIs.
+- 🔄 Managing Git workflows, deployments, and production environments.
+- 📚 Always learning and exploring new technologies.
 
 ---
 
